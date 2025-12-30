@@ -1,0 +1,7 @@
+name: TBConnector
+version: '1.0-SNAPSHOT'
+main: pl.techblock.tbconnector.TBConnector
+api-version: '1.21'
+authors: [ linuxnakoksie ]
+description: Connects TBSync with other things
+website: https://github.com/MateuszSerafin/TBConnector
